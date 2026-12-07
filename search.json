@@ -434,7 +434,7 @@
     "href": "cite.html#dashboard",
     "title": "Cite",
     "section": "Dashboard",
-    "text": "Dashboard\n\nHelveston, John Paul (2026). US Vehicle Trends Dashboard. https://vehicletrends.us\n\n@misc{helveston2026vehicletrends,\n  author = {Helveston, John Paul},\n  title  = {{US Vehicle Trends Dashboard}},\n  year   = {2026},\n  url    = {https://vehicletrends.us}\n}"
+    "text": "Dashboard\n\nHelveston, John Paul (2026). US Vehicle Trends Dashboard. https://vehicletrends.us\n\n@misc{helveston2026vehicletrends,\n  author = {Helveston, John Paul and Sarva, Nithin},\n  title  = {{US Vehicle Trends Dashboard}},\n  year   = {2026},\n  url    = {https://vehicletrends.us}\n}"
   },
   {
     "objectID": "cite.html#r-data-package",
